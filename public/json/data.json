@@ -2,7 +2,8 @@
     "header": {
         "name" : "Claudia E.F.",
         "title_1" : "Full Stack Web Developer",
-        "title_2" : "UI Developer",
+        "title_2" : "70% Front-End",
+        "title_3" : "30% Back-End",
         "location": "Bogotá, Colombia",
         "picture" : "./img/about_2.jpg",
         "social_media": [
