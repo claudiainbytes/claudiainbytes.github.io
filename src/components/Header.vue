@@ -9,9 +9,11 @@
             </div>
           </div>
           <div class="w-full text-center p-4 mb-0 prose max-w-none">
-            <h1 class="my-0 text-primary">{{ headerData.title_1 }}</h1>
-            <h4 class="mt-2 mb-0 text-secondary">{{ headerData.title_2 }}</h4>
-            <h4 class="my-0 text-secondary">{{ headerData.title_3 }}</h4>
+            <h1 class="my-0 text-primary">{{ headerData.name }}</h1>
+            <h2 class="my-0 text-secondary">{{ headerData.title_1 }}</h2>
+            <h4 class="mt-2 mb-0 text-tertiary">{{ headerData.title_2 }}</h4>
+            <h4 class="my-0 text-tertiary">{{ headerData.title_3 }}</h4>
+            <h4 class="my-0 text-tertiary">{{ headerData.title_4 }}</h4>
           </div>
           <div class="w-full text-center p-4 prose prose-a:text-lg max-w-none">
             <h4 class="my-0"><i class="fa-solid fa-location-dot text-lg mr-2 mb-2"></i>{{ headerData.location }}</h4>
